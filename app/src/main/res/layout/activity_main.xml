@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_cloud_sky"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="YOUR WELLNESS JOURNEY"
+            android:textColor="#648DAA"
+            android:textSize="12sp"
+            android:letterSpacing="0.15"
+            android:textStyle="bold"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Discover Your\nHealthy Rhythm ✨"
+            android:textColor="#385B78"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="A little step towards a healthier you 🌸."
+            android:textColor="#718DA3"
+            android:textSize="15sp"/>
+        <!-- Cloud and star illustration -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="205dp"
+            android:layout_marginTop="22dp"
+            app:cardBackgroundColor="#BFE8FF"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#FFFFFF"
+            app:strokeWidth="1dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/fitness_wellness"
+                android:scaleType="fitCenter"
+                android:contentDescription="White clouds and yellow stars"/>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="Your Wellness Blueprint 💪"
+            android:textColor="#385B78"
+            android:textSize="21sp"
+            android:textStyle="bold"/>
+        <!-- Gender -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Your Gender"
+            android:textColor="#52748F"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+        <RadioGroup
+            android:id="@+id/rgGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+            <RadioButton
+                android:id="@+id/rbMale"
+                android:layout_width="0dp"
+                android:layout_height="65dp"
+                android:layout_weight="1"
+                android:text="♂  Male"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#397BA5"
+                android:buttonTint="#78BDE8"
+                android:gravity="center"
+                android:background="@drawable/bg_gender_male"
+                android:layout_marginEnd="8dp"
+                android:padding="8dp" />
+            <RadioButton
+                android:id="@+id/rbFemale"
+                android:layout_width="0dp"
+                android:layout_height="65dp"
+                android:layout_weight="1"
+                android:text="♀  Female"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#C46F9B"
+                android:buttonTint="#E9A7C8"
+                android:gravity="center"
+                android:background="@drawable/bg_gender_female"
+                android:layout_marginStart="8dp"
+                android:padding="8dp" />
+        </RadioGroup>
+        <!-- Age -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Your Age"
+            android:textColor="#52748F"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="8dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="15dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#D5EAF8"
+            app:strokeWidth="1dp">
+            <EditText
+                android:id="@+id/etAge"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:hint="Enter your age"
+                android:inputType="number"
+                android:padding="15dp"
+                android:textColor="#385B78"
+                android:textColorHint="#9BB3C5"
+                android:textSize="15sp"/>
+        </com.google.android.material.card.MaterialCardView>
+        <!-- Height -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Height (cm)"
+            android:textColor="#52748F"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="8dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="15dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#D5EAF8"
+            app:strokeWidth="1dp">
+            <EditText
+                android:id="@+id/etHeightCm"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:hint="Enter height in cm"
+                android:inputType="numberDecimal"
+                android:padding="15dp"
+                android:textColor="#385B78"
+                android:textColorHint="#9BB3C5"
+                android:textSize="15sp"/>
+        </com.google.android.material.card.MaterialCardView>
+        <!-- Weight -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Weight (kg)"
+            android:textColor="#52748F"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="8dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="15dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#D5EAF8"
+            app:strokeWidth="1dp">
+            <EditText
+                android:id="@+id/etWeight"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:hint="Enter weight in kg"
+                android:inputType="numberDecimal"
+                android:padding="15dp"
+                android:textColor="#385B78"
+                android:textColorHint="#9BB3C5"
+                android:textSize="15sp"/>
+        </com.google.android.material.card.MaterialCardView>
+        <!-- Action buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:weightSum="2">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCalculate"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1.25"
+                android:layout_marginEnd="7dp"
+                android:text="Check Health 💗"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:backgroundTint="#F29BB8"
+                app:cornerRadius="17dp"
+                app:elevation="2dp"/>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReset"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="0.75"
+                android:layout_marginStart="7dp"
+                android:text="Reset 💫"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:backgroundTint="#78BDEB"
+                app:cornerRadius="17dp"
+                app:elevation="2dp"/>
+        </LinearLayout>
+        <!-- BMI result -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="15dp"
+            app:cardBackgroundColor="#F7FCFF"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#D8EAF7"
+            app:strokeWidth="1dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="20dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fitness Insights 🏋️"
+                    android:textColor="#7294AB"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.12"/>
+                <TextView
+                    android:id="@+id/tvBMIResult"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="☁️ Your Score"
+                    android:textColor="#477FA6"
+                    android:textSize="38sp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:id="@+id/tvBMICategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:text="A Little Surprise Awaits! 🎁"
+                    android:textColor="#F09AB6"
+                    android:textSize="17sp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:id="@+id/tvHealthTip"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:text="Know your numbers, love yourself! 💕"
+                    android:textColor="#829BAE"
+                    android:textSize="14sp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="🔥 Never Give Up"
+                    android:textColor="#F29BB8"
+                    android:textSize="22sp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>
+
+
+
+
+

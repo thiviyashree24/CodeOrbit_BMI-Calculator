@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="150dp"
+    android:viewportWidth="320"
+    android:viewportHeight="150">
+
+    <!-- Left cloud -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M18,91 C18,78 28,68 42,68 C45,48 62,37 81,43 C93,25 120,30 128,49 C145,48 157,61 157,77 C157,89 147,98 134,98 L38,98 C26,98 18,95 18,91 Z"/>
+
+    <!-- Right cloud -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M177,111 C177,97 188,88 202,88 C205,69 221,58 240,64 C250,46 276,50 284,69 C301,68 312,81 312,96 C312,108 302,116 289,116 L197,116 C185,116 177,115 177,111 Z"/>
+
+    <!-- Small floating cloud -->
+    <path
+        android:fillColor="#F7FFFFFF"
+        android:pathData="M112,26 C112,19 119,14 127,15 C132,4 148,3 154,15 C165,14 173,21 173,29 C173,36 167,40 158,40 L126,40 C117,40 112,35 112,26 Z"/>
+
+    <!-- Yellow stars -->
+    <path
+        android:fillColor="#FFFFD66B"
+        android:pathData="M49,18 L53,28 L64,29 L56,36 L58,47 L49,41 L40,47 L42,36 L34,29 L45,28 Z"/>
+
+    <path
+        android:fillColor="#FFFFD66B"
+        android:pathData="M244,20 L247,28 L256,29 L249,35 L251,44 L244,39 L237,44 L239,35 L232,29 L241,28 Z"/>
+
+    <path
+        android:fillColor="#FFFFD66B"
+        android:pathData="M191,52 L194,59 L202,60 L196,66 L197,74 L191,70 L184,74 L186,66 L180,60 L188,59 Z"/>
+
+    <path
+        android:fillColor="#FFFFD66B"
+        android:pathData="M88,112 L91,119 L99,120 L93,126 L94,134 L88,130 L81,134 L83,126 L77,120 L85,119 Z"/>
+
+    <!-- Tiny decorative dots -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M19,43 A3,3 0,1 0 25,43 A3,3 0,1 0 19,43 Z"/>
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M286,35 A3,3 0,1 0 292,35 A3,3 0,1 0 286,35 Z"/>
+
+</vector>
